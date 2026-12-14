@@ -19,14 +19,12 @@ public class StreamerConfig {
     public void toggleEnabled() {
         enabled = !enabled;
     }
-
     public void toggleHideOthers() {
         hideOthers = !hideOthers;
     }
     public void toggleHideSkin() {
         hideSkin = !hideSkin;
     }
-
     public void toggleHideCoords() {
         hideCoords = !hideCoords;
     }
